@@ -10,6 +10,44 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .diet-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      width: fit-content;
+    }
+    .diet-tag::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .diet-tag.veg {
+      color: #4ade80;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(74, 222, 128, 0.35);
+    }
+    .diet-tag.veg::before {
+      background: #22c55e;
+    }
+    .diet-tag.non-veg {
+      color: #f87171;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+    }
+    .diet-tag.non-veg::before {
+      background: #ef4444;
+    }
+  </style>
 </head>
 <body>
 
@@ -37,140 +75,269 @@
       <p>Good coffee, comforting food and little reasons to stay a little longer.</p>
     </div>
   </section>
+
   <section class="section menu-section">
     <div class="menu-intro">
-      <div class="section-kicker">SIGNATURES</div>
-      <h2>Pick your mood.</h2>
+      <div class="section-kicker">01 · HOT & COLD BEVERAGES</div>
+      <h2>Pick your cup.</h2>
       <p>Every item is made for the moments around the table. Tap <strong>View details</strong> for the full flavor note.</p>
     </div>
     <div class="menu-grid">
 
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/caffinity-signature.jpg" alt="signature coffee with silky milk and cinnamon">
-      </div>
-      <div class="menu-number">01</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Caffinity Signature</h3><span>₹180</span></div>
-        <p>Espresso, silky steamed milk, vanilla and a whisper of cinnamon.</p>
-        <button class="details-btn" data-item="Caffinity Signature" data-price="₹180" data-details="Espresso, silky steamed milk, vanilla and a whisper of cinnamon.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/cappuccino-cafe-latte.jpg" alt="Cappuccino and Café Latte with steamed milk foam">
+        </div>
+        <div class="menu-number">01</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Cappuccino & Café Latte</h3><span>₹160</span></div>
+          <p>The universal baseline espresso drinks on every café menu.</p>
+          <button class="details-btn" data-item="Cappuccino & Café Latte" data-price="₹160" data-details="Veg • The universal baseline espresso drinks on every café menu.">View details</button>
+        </div>
+      </article>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/golden-latte.jpg" alt="golden turmeric latte">
-      </div>
-      <div class="menu-number">02</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Golden Latte</h3><span>₹210</span></div>
-        <p>Turmeric, espresso, oat milk, honey and a warm spice finish.</p>
-        <button class="details-btn" data-item="Golden Latte" data-price="₹210" data-details="Turmeric, espresso, oat milk, honey and a warm spice finish.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/cold-coffee-frappe.jpg" alt="Classic Cold Coffee and Frappe topped with chocolate drizzle">
+        </div>
+        <div class="menu-number">02</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Classic Cold Coffee & Frappes</h3><span>₹190</span></div>
+          <p>Blended iced coffee—often topped with chocolate drizzle or vanilla ice cream—is one of the highest-selling items across Indian college and neighborhood cafés.</p>
+          <button class="details-btn" data-item="Classic Cold Coffee & Frappes" data-price="₹190" data-details="Veg • Blended iced coffee—often topped with chocolate drizzle or vanilla ice cream—is one of the highest-selling items across Indian college and neighborhood cafés.">View details</button>
+        </div>
+      </article>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/mocha-noir.jpg" alt="dark chocolate mocha">
-      </div>
-      <div class="menu-number">03</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Mocha Noir</h3><span>₹220</span></div>
-        <p>Dark cocoa, double espresso, steamed milk and cacao dust.</p>
-        <button class="details-btn" data-item="Mocha Noir" data-price="₹220" data-details="Dark cocoa, double espresso, steamed milk and cacao dust.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/masala-chai-bun-maska.jpg" alt="Masala Chai in kulhad with toasted Bun Maska">
+        </div>
+        <div class="menu-number">03</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Masala Chai & Bun Maska</h3><span>₹90</span></div>
+          <p>Almost every casual Indian café keeps spiced tea paired with buttered buns or biscuits on the menu for non-coffee drinkers.</p>
+          <button class="details-btn" data-item="Masala Chai & Bun Maska" data-price="₹90" data-details="Veg • Almost every casual Indian café keeps spiced tea paired with buttered buns or biscuits on the menu for non-coffee drinkers.">View details</button>
+        </div>
+      </article>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/cold-brew-tonic.jpg" alt="iced cold brew coffee">
-      </div>
-      <div class="menu-number">04</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Cold Brew Tonic</h3><span>₹195</span></div>
-        <p>Slow-steeped cold brew lifted with citrus tonic and orange peel.</p>
-        <button class="details-btn" data-item="Cold Brew Tonic" data-price="₹195" data-details="Slow-steeped cold brew lifted with citrus tonic and orange peel.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/iced-tea-virgin-mojito.jpg" alt="Lemon Peach Iced Tea and Mint Virgin Mojito">
+        </div>
+        <div class="menu-number">04</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Iced Tea & Virgin Mojito</h3><span>₹145</span></div>
+          <p>Lemon or peach iced tea and mint-lime mojitos serve as the standard non-coffee refreshers.</p>
+          <button class="details-btn" data-item="Iced Tea & Virgin Mojito" data-price="₹145" data-details="Veg • Lemon or peach iced tea and mint-lime mojitos serve as the standard non-coffee refreshers.">View details</button>
+        </div>
+      </article>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/pistachio-croissant.jpg" alt="pistachio croissant">
-      </div>
-      <div class="menu-number">05</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Pistachio Croissant</h3><span>₹170</span></div>
-        <p>Flaky butter pastry with pistachio cream and toasted nuts.</p>
-        <button class="details-btn" data-item="Pistachio Croissant" data-price="₹170" data-details="Flaky butter pastry with pistachio cream and toasted nuts.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/hot-chocolate.jpg" alt="Rich Hot Chocolate with marshmallows and cocoa dust">
+        </div>
+        <div class="menu-number">05</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Hot Chocolate</h3><span>₹170</span></div>
+          <p>A winter staple across North Indian cafés, often served with marshmallows or a dusting of cocoa.</p>
+          <button class="details-btn" data-item="Hot Chocolate" data-price="₹170" data-details="Veg • A winter staple across North Indian cafés, often served with marshmallows or a dusting of cocoa.">View details</button>
+        </div>
+      </article>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/cinnamon-french-toast.jpg" alt="cinnamon french toast">
-      </div>
-      <div class="menu-number">06</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Cinnamon French Toast</h3><span>₹240</span></div>
-        <p>Brioche, cinnamon sugar, maple drizzle and seasonal fruit.</p>
-        <button class="details-btn" data-item="Cinnamon French Toast" data-price="₹240" data-details="Brioche, cinnamon sugar, maple drizzle and seasonal fruit.">View details</button>
-      </div>
-    </article>
+    </div>
+  </section>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/roasted-veg-sandwich.jpg" alt="roasted vegetable sandwich">
-      </div>
-      <div class="menu-number">07</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Roasted Veg Sandwich</h3><span>₹260</span></div>
-        <p>Herbed vegetables, whipped feta and greens on toasted sourdough.</p>
-        <button class="details-btn" data-item="Roasted Veg Sandwich" data-price="₹260" data-details="Herbed vegetables, whipped feta and greens on toasted sourdough.">View details</button>
-      </div>
-    </article>
+  <section class="section menu-section">
+    <div class="menu-intro">
+      <div class="section-kicker">02 · SANDWICHES, TOAST & WRAPS</div>
+      <h2>Hearty & toasted.</h2>
+      <p>Freshly grilled breads, sourdough toasts, and wraps packed with café favorites.</p>
+    </div>
+    <div class="menu-grid">
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/chocolate-hazelnut-tart.jpg" alt="chocolate hazelnut dessert">
-      </div>
-      <div class="menu-number">08</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Chocolate Hazelnut Tart</h3><span>₹190</span></div>
-        <p>Silky chocolate filling, roasted hazelnut crunch and sea salt.</p>
-        <button class="details-btn" data-item="Chocolate Hazelnut Tart" data-price="₹190" data-details="Silky chocolate filling, roasted hazelnut crunch and sea salt.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/paneer-tikka-sandwich-wrap.jpg" alt="Paneer Tikka Grilled Sandwich and Wrap with mint chutney">
+        </div>
+        <div class="menu-number">06</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Paneer Tikka Sandwich / Wrap</h3><span>₹210</span></div>
+          <p>Spiced marinated cottage cheese with mint chutney and onions in grilled bread or a tortilla wrap—arguably the most popular savory café filling in India.</p>
+          <button class="details-btn" data-item="Paneer Tikka Sandwich / Wrap" data-price="₹210" data-details="Veg • Spiced marinated cottage cheese with mint chutney and onions in grilled bread or a tortilla wrap—arguably the most popular savory café filling in India.">View details</button>
+        </div>
+      </article>
 
-    
-    
-    <article class="menu-card reveal">
-      <div class="menu-photo">
-        <img src="images/berry-cheesecake.jpg" alt="berry cheesecake">
-      </div>
-      <div class="menu-number">09</div>
-      <div class="menu-card-main">
-        <div class="menu-title-row"><h3>Berry Cheesecake</h3><span>₹210</span></div>
-        <p>Creamy vanilla cheesecake, berry compote and almond crumble.</p>
-        <button class="details-btn" data-item="Berry Cheesecake" data-price="₹210" data-details="Creamy vanilla cheesecake, berry compote and almond crumble.">View details</button>
-      </div>
-    </article>
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/bombay-veg-club-sandwich.jpg" alt="Bombay Grilled Veg Club Sandwich with fries">
+        </div>
+        <div class="menu-number">07</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Bombay Grilled / Classic Veg Club Sandwich</h3><span>₹190</span></div>
+          <p>Multi-layered toasted sandwiches stuffed with cucumber, tomato, potato, cheese, and green chutney, usually served with fries.</p>
+          <button class="details-btn" data-item="Bombay Grilled / Classic Veg Club Sandwich" data-price="₹190" data-details="Veg • Multi-layered toasted sandwiches stuffed with cucumber, tomato, potato, cheese, and green chutney, usually served with fries.">View details</button>
+        </div>
+      </article>
 
-    
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/corn-cheese-sandwich.jpg" alt="Grilled Corn and Cheese Sandwich">
+        </div>
+        <div class="menu-number">08</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Corn & Cheese Sandwich</h3><span>₹155</span></div>
+          <p>A milder, kid- and student-friendly staple made with sweet corn, melted mozzarella/processed cheese, and black pepper.</p>
+          <button class="details-btn" data-item="Corn & Cheese Sandwich" data-price="₹155" data-details="Veg • A milder, kid- and student-friendly staple made with sweet corn, melted mozzarella/processed cheese, and black pepper.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/avocado-mushroom-toast.jpg" alt="Sourdough Avocado Toast and Sautéed Mushroom Toast">
+        </div>
+        <div class="menu-number">09</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Avocado Toast / Mushroom Toast</h3><span>₹260</span></div>
+          <p>Found in almost every third-wave or specialty coffee shop, typically served on sourdough with feta, chili flakes, or sautéed mushrooms.</p>
+          <button class="details-btn" data-item="Avocado Toast / Mushroom Toast" data-price="₹260" data-details="Veg • Found in almost every third-wave or specialty coffee shop, typically served on sourdough with feta, chili flakes, or sautéed mushrooms.">View details</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section menu-section">
+    <div class="menu-intro">
+      <div class="section-kicker">03 · QUICK BITES & COMFORT FOOD</div>
+      <h2>Shareable & cozy.</h2>
+      <p>Table favorites made for lingering conversations and late-afternoon cravings.</p>
+    </div>
+    <div class="menu-grid">
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/peri-peri-cheese-fries.jpg" alt="Peri-Peri Fries and Cheese Loaded Fries">
+        </div>
+        <div class="menu-number">10</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Peri-Peri Fries & Cheese Loaded Fries</h3><span>₹160</span></div>
+          <p>The default shareable side dish at nearly every café table.</p>
+          <button class="details-btn" data-item="Peri-Peri Fries & Cheese Loaded Fries" data-price="₹160" data-details="Veg • The default shareable side dish at nearly every café table.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/cheese-garlic-bread-bruschetta.jpg" alt="Cheese Garlic Bread and Tomato Basil Bruschetta">
+        </div>
+        <div class="menu-number">11</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Cheese Garlic Bread & Bruschetta</h3><span>₹180</span></div>
+          <p>Toasted baguette slices topped either with melted garlic-herb cheese or diced tomatoes, basil, and olive oil.</p>
+          <button class="details-btn" data-item="Cheese Garlic Bread & Bruschetta" data-price="₹180" data-details="Veg • Toasted baguette slices topped either with melted garlic-herb cheese or diced tomatoes, basil, and olive oil.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/white-pink-sauce-pasta.jpg" alt="Creamy White Sauce and Pink Sauce Penne Pasta">
+        </div>
+        <div class="menu-number">12</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>White Sauce / Pink Sauce Pasta</h3><span>₹230</span></div>
+          <p>Penne tossed in creamy béchamel (Alfredo) or mixed tomato-cream sauce with bell peppers, broccoli, and olives.</p>
+          <button class="details-btn" data-item="White Sauce / Pink Sauce Pasta" data-price="₹230" data-details="Veg • Penne tossed in creamy béchamel (Alfredo) or mixed tomato-cream sauce with bell peppers, broccoli, and olives.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/masala-cheese-maggi.jpg" alt="Hot Masala and Cheese Maggi bowl">
+        </div>
+        <div class="menu-number">13</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Masala / Cheese Maggi</h3><span>₹105</span></div>
+          <p>A fixture in student-oriented and hill-station cafés across India.</p>
+          <button class="details-btn" data-item="Masala / Cheese Maggi" data-price="₹105" data-details="Veg • A fixture in student-oriented and hill-station cafés across India.">View details</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section menu-section">
+    <div class="menu-intro">
+      <div class="section-kicker">04 · BAKERY & DESSERTS</div>
+      <h2>Sweet finishes.</h2>
+      <p>Warm bakes, flaky pastries, and classic desserts crafted to pair with espresso.</p>
+    </div>
+    <div class="menu-grid">
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/warm-chocolate-brownie.jpg" alt="Warm Chocolate Brownie with vanilla ice cream">
+        </div>
+        <div class="menu-number">14</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Warm Chocolate Brownie (with Ice Cream)</h3><span>₹175</span></div>
+          <p>Dense walnut or fudge brownies served warm, frequently paired with a scoop of vanilla ice cream and hot chocolate sauce.</p>
+          <button class="details-btn" data-item="Warm Chocolate Brownie (with Ice Cream)" data-price="₹175" data-details="Veg • Dense walnut or fudge brownies served warm, frequently paired with a scoop of vanilla ice cream and hot chocolate sauce.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/blueberry-biscoff-cheesecake.jpg" alt="Blueberry and Lotus Biscoff Cheesecake slices">
+        </div>
+        <div class="menu-number">15</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Blueberry / Lotus Biscoff Cheesecake</h3><span>₹240</span></div>
+          <p>No-bake or baked cream cheese slices topped with berry compote or crushed Biscoff spread.</p>
+          <button class="details-btn" data-item="Blueberry / Lotus Biscoff Cheesecake" data-price="₹240" data-details="Veg • No-bake or baked cream cheese slices topped with berry compote or crushed Biscoff spread.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/butter-croissant-pain-au-chocolat.jpg" alt="Flaky Butter Croissant and Pain au Chocolat">
+        </div>
+        <div class="menu-number">16</div>
+        <div class="menu-card-main">
+          <span class="diet-tag veg">Veg</span>
+          <div class="menu-title-row"><h3>Butter Croissant & Pain au Chocolat</h3><span>₹135</span></div>
+          <p>Standard laminated pastries displayed in the glass counter next to the espresso machine.</p>
+          <button class="details-btn" data-item="Butter Croissant & Pain au Chocolat" data-price="₹135" data-details="Veg • Standard laminated pastries displayed in the glass counter next to the espresso machine.">View details</button>
+        </div>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-photo">
+          <img src="images/tiramisu-chocolate-muffins.jpg" alt="Tiramisu dessert cup and Chocolate Muffin">
+        </div>
+        <div class="menu-number">17</div>
+        <div class="menu-card-main">
+          <span class="diet-tag non-veg">Non-Veg (Contains Egg)</span>
+          <div class="menu-title-row"><h3>Tiramisu & Chocolate Muffins</h3><span>₹175</span></div>
+          <p>Coffee-soaked ladyfinger desserts or single-serve bakery muffins that pair directly with espresso drinks.</p>
+          <button class="details-btn" data-item="Tiramisu & Chocolate Muffins" data-price="₹175" data-details="Non-Veg (Contains Egg) • Coffee-soaked ladyfinger desserts or single-serve bakery muffins that pair directly with espresso drinks.">View details</button>
+        </div>
+      </article>
+
     </div>
   </section>
 
